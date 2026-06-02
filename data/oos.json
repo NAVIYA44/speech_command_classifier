@@ -1,0 +1,62 @@
+[
+    {
+        "text": "what is the weather today",
+        "label": "oos"
+    },
+    {
+        "text": "navigate to home",
+        "label": "oos"
+    },
+    {
+        "text": "call mom",
+        "label": "oos"
+    },
+    {
+        "text": "hello",
+        "label": "oos"
+    },
+    {
+        "text": "hi there",
+        "label": "oos"
+    },
+    {
+        "text": "send a message",
+        "label": "oos"
+    },
+    {
+        "text": "tell me a joke",
+        "label": "oos"
+    },
+    {
+        "text": "open the window",
+        "label": "oos"
+    },
+    {
+        "text": "turn on the wipers",
+        "label": "oos"
+    },
+    {
+        "text": "how far is the gas station",
+        "label": "oos"
+    },
+    {
+        "text": "play some rock music",
+        "label": "oos"
+    },
+    {
+        "text": "who is the prime minister",
+        "label": "oos"
+    },
+    {
+        "text": "what time is it",
+        "label": "oos"
+    },
+    {
+        "text": "set a timer for 5 minutes",
+        "label": "oos"
+    },
+    {
+        "text": "cancel my appointment",
+        "label": "oos"
+    }
+]
